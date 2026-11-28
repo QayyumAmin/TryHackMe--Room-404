@@ -18,7 +18,20 @@ The assessment focuses on identifying exposed services, performing web enumerati
 - Examine potential Git repository exposure.
 - Identify security risks and recommend mitigation strategies.
 
-3. Step
+3. Lab Environment
+
+
+| Item | Details |
+|---|---|
+| Platform | TryHackMe |
+| Lab | Room 404 |
+| Attacker Machine | TryHackMe AttackBox |
+| Target IP Address | `10.48.131.39` |
+| Operating System | Kali Linux (AttackBox) |
+| Open Ports | 22, 8080 |
+| Tools | Nmap, Feroxbuster, Web Browser, Linux |
+
+4. Step
 
 <img width="882" height="260" alt="Screenshot 2026-11-28 201217" src="https://github.com/user-attachments/assets/dad1f7b1-6192-4c28-ab49-29197a2ea609" />
 
